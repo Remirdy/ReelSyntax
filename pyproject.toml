@@ -37,7 +37,7 @@ Changelog = "https://github.com/Remirdy/ReelSyntax/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 render = ["Pillow==13.0.0"]
-browser = ["Pillow==13.0.0", "playwright==1.65.2"]
+browser = ["Pillow==13.0.0", "playwright==1.65.3"]
 
 [project.scripts]
 reelsyntax = "reelsyntax.cli:main"
